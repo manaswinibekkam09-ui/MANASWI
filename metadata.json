@@ -1,0 +1,6 @@
+{
+  "name": "VYORA",
+  "description": "The Human Potential Intelligence Ecosystem — Discover your potential, develop capabilities, demonstrate real competence, connect with opportunities, and evolve continuously.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
