@@ -3,6 +3,7 @@
   "appId": "1:348454216529:web:dfa7b81c91d1cee7c2a970",
   "apiKey": "AIzaSyC_PEfeXUepfhdd03spkyb7x56k3NbmqBw",
   "authDomain": "fluid-optics-34cnq.firebaseapp.com",
+  "firestoreDatabaseId": "ai-studio-vyora-ba50a546-ec43-4e39-b737-2bada5f96008",
   "storageBucket": "fluid-optics-34cnq.firebasestorage.app",
   "messagingSenderId": "348454216529",
   "measurementId": "",

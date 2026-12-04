@@ -3,7 +3,6 @@ import express from 'express';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { and, eq } from 'drizzle-orm';
-import { createServer as createViteServer } from 'vite';
 import { db } from './src/db/index.ts';
 import {
   achievements,
@@ -39,7 +38,7 @@ import {
   recordGrowthEvent,
 } from './src/db/repositories.ts';
 import {
-  AuthRequest,
+  type AuthRequest,
   optionalAuth,
   requireAdmin,
   requireAuth,
@@ -1310,6 +1309,7 @@ async function startServer() {
 
   // Vite dev middleware or production static serving
   if (process.env.NODE_ENV !== 'production') {
+    const { createServer: createViteServer } = await import('vite');
     const vite = await createViteServer({
       server: { middlewareMode: true },
       appType: 'spa',

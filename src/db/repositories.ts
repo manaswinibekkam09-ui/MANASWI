@@ -25,7 +25,7 @@ import {
   skills,
   users,
 } from './schema.ts';
-import { UserGrowthContext } from '../lib/gemini.ts';
+import type { UserGrowthContext } from '../lib/gemini.ts';
 
 export async function recordAuditLog(params: {
   actorUserId?: number | null;
